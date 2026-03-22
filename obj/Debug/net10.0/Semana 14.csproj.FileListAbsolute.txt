@@ -1,0 +1,14 @@
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\bin\Debug\net10.0\Semana 14.exe
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\bin\Debug\net10.0\Semana 14.deps.json
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\bin\Debug\net10.0\Semana 14.runtimeconfig.json
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\bin\Debug\net10.0\Semana 14.dll
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\bin\Debug\net10.0\Semana 14.pdb
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\obj\Debug\net10.0\Semana 14.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\obj\Debug\net10.0\Semana 14.AssemblyInfoInputs.cache
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\obj\Debug\net10.0\Semana 14.AssemblyInfo.cs
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\obj\Debug\net10.0\Semana 14.csproj.CoreCompileInputs.cache
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\obj\Debug\net10.0\Semana 14.dll
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\obj\Debug\net10.0\refint\Semana 14.dll
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\obj\Debug\net10.0\Semana 14.pdb
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\obj\Debug\net10.0\Semana 14.genruntimeconfig.cache
+C:\Users\HOME\OneDrive\Desktop\UEA\ESTRUCTURA DE DATOS\Semana 14\obj\Debug\net10.0\ref\Semana 14.dll
